@@ -11,6 +11,10 @@
 
 # GLOW: Glitch Optimization with Retiming for Low Power
 
+
+> [!WARNING]
+> 🚧 **Work in progress** — we are still cleaning up the code and documentation. Expect changes to the interfaces and file formats until this notice is removed.
+
 GLOW is a retiming framework that simultaneously regulates timing and minimizes dynamic power by analyzing and reducing a circuit's switching activity. It formulates retiming as an exact Mixed-Integer Linear Programming (MILP) problem that jointly accounts for the effects of register placement on glitching, load capacitances, combinational delay propagation, and register count — identifying register positions that prevent the appearance and propagation of power-expensive glitches while meeting a target clock period.
 
 ## Publication
