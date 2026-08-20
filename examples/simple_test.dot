@@ -1,0 +1,20 @@
+diGraph G {
+    pi0 [comment="{\"INPUT_CAPs\":{}, \"DELAYs\":{}, \"SENSITIVITY\":{}}"];
+    pi1 [comment="{\"INPUT_CAPs\":{}, \"DELAYs\":{}, \"SENSITIVITY\":{}}"];
+    pi2 [comment="{\"INPUT_CAPs\":{}, \"DELAYs\":{}, \"SENSITIVITY\":{}}"];
+    pi3 [comment="{\"INPUT_CAPs\":{}, \"DELAYs\":{}, \"SENSITIVITY\":{}}"];
+    po1 [comment="{\"INPUT_CAPs\":{\"0\":0.0}, \"DELAYs\":{}, \"SENSITIVITY\":{}}"];
+    a [comment="{\"INPUT_CAPs\":{\"0\":1.0, \"1\":1.0}, \"DELAYs\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}}, \"SENSITIVITY\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}} }"];
+    b [comment="{\"INPUT_CAPs\":{\"0\":1.0, \"1\":1.0}, \"DELAYs\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}}, \"SENSITIVITY\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}} }"];
+    c [comment="{\"INPUT_CAPs\":{\"0\":1.0, \"1\":1.0}, \"DELAYs\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}}, \"SENSITIVITY\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}} }"];
+    d [comment="{\"INPUT_CAPs\":{\"0\":1.0, \"1\":1.0}, \"DELAYs\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}}, \"SENSITIVITY\":{\"0\":{\"0\":1.0}, \"1\":{\"0\":1.0}} }"];    
+    pi0 -> a [comment="0-0-0"];
+    pi1 -> a [comment="1-0-0"];
+    pi2 -> b [comment="0-0-0"];
+    pi3 -> b [comment="1-0-0"];
+    a -> c [comment="0-0-1"];
+    b -> c [comment="1-0-0"];
+    c -> d [comment="0-0-1"];
+    a -> d [comment="1-0-0"];
+    d -> po1 [comment="0-0-1"];
+}

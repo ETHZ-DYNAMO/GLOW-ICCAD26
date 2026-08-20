@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Solver artifacts
+*.lp
+gurobi.log
+
+# GLOW outputs
+results/
+output_retimed.dot
+*_glow.dot
+*.run.log
+*.time.log
+
+# Benchmark data (not redistributed)
+benchmarks/

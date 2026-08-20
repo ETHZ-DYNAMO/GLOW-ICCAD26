@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use GLOW in your research, please cite the paper below."
+title: "GLOW: Glitch Optimization with Retiming for Low Power"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Jiantao
+    affiliation: ETH Zurich
+  - family-names: Rizzi
+    given-names: Carmine
+    affiliation: ETH Zurich
+  - family-names: Jaipuriyar
+    given-names: Pravriti
+    affiliation: Cadence Design Systems
+  - family-names: Schorr
+    given-names: Ulrike
+    affiliation: Cadence Design Systems
+  - family-names: Richter
+    given-names: Sascha
+    affiliation: Cadence Design Systems
+  - family-names: Sood
+    given-names: Ankush
+    affiliation: Cadence Design Systems
+  - family-names: Josipović
+    given-names: Lana
+    affiliation: ETH Zurich
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "GLOW: Glitch Optimization with Retiming for Low Power"
+  authors:
+    - family-names: Liu
+      given-names: Jiantao
+    - family-names: Rizzi
+      given-names: Carmine
+    - family-names: Jaipuriyar
+      given-names: Pravriti
+    - family-names: Schorr
+      given-names: Ulrike
+    - family-names: Richter
+      given-names: Sascha
+    - family-names: Sood
+      given-names: Ankush
+    - family-names: Josipović
+      given-names: Lana
+  collection-title: "IEEE/ACM International Conference on Computer-Aided Design (ICCAD '26)"
+  year: 2026
+  doi: 10.1145/3831252.3834085
